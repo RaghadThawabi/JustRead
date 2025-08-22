@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*
+.bigBK{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background: url("images/BK.jpg");
+}*/
+
+.book-container {
+    width: 90%;
+    max-width: 1200px; /* Limits the maximum width */
+    box-shadow: 0 0 8px 5px #936639;
+    border-radius: 10px;
+    padding: 20px;
+    font-family: "Montserrat", sans-serif;
+    background-color: #7F4F24;
+    margin-bottom: 20px ;
+    display: flex;
+    text-align: center;
+}
+
+.slider-wrapper{
+    padding-top: 40px;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 70px 55px;
+}
+
+.card-list .card-item {
+
+    font-family: "Montserrat", sans-serif;
+    color: #fff;
+    user-select: none;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.5);
+    backdrop-filter: blur(30px);
+}
+
+
+
+.card-list .card-item .book-image {
+    width: 150px;
+    height: 200px;
+    margin-bottom: 40px;
+    border: 3px solid #333d29;
+    box-shadow: 0 0 8px 6px #333d29;
+    padding: 3px;
+    background-color: #656d4a;
+}
+.card-list .card-item .book-image:hover{
+
+}
+.card-list .card-item .book-type {
+    font-size: 1.3rem;
+    color: #C2C5AA;
+    font-weight: 500;
+    margin: 5px 0 6px;
+    text-align: center;
+}
+.card-list .card-item .book-description{
+    font-size: 1rem;
+    color: #333d29;
+    font-weight: 400;
+    margin: 14px 0 40px;
+    font-style: italic;
+    text-align: center;
+}
+
+.card-list .card-item .message-button{
+    font-size: 1.25rem;
+    padding: 10px 35px;
+    color:  #fff;
+    background-color: #656d4a;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: 0.2s ease;
+}
+.card-list .card-item .message-button:hover{
+    background:  rgba(255,255,255,0.1);
+    border: 1px solid #fff;
+    color: #656d4a;
+}
+.slider-wrapper .swiper-pagination-bullet {
+    background: #fff;
+    height: 15px;
+    width: 15px;
+}
+.slider-wrapper .swiper-slide-button {
+    color: #fff;
+    margin-top: -50px;
+    transition: 0.2s ease;
+}
+.slider-wrapper .swiper-slide-button:hover{
+    color: #333d29;
+
+}
+@media (max-width: 768px) {
+    .slider-wrapper {
+        margin: 0 10px 40px;
+
+    }
+
+    .slider-wrapper .swiper-slide-button {
+        display: none;
+    }
+}
+.card-item img {
+    transition: transform 0.3s ease;
+}
+
+.card-item:hover {
+    transform: translateY(-10px); /* Shift the card upwards */
+}
+
+.card-item:hover img {
+    transform: scale(1.3); /* Optionally, scale the image slightly on hover */
+}
+.card-item:hover{
+
+    margin-top: 20px;
+}
